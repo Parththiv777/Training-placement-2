@@ -1,0 +1,42 @@
+class Solution {
+    public void nextPermutation(int[] nums) {
+
+        // Step 1: Find the pivot
+        int p = -1;
+
+        for (int i = nums.length - 2; i >= 0; i--) {
+            if (nums[i] < nums[i + 1]) {
+                p = i;
+                break;
+            }
+        }
+
+        // Step 2: Find the next greater element and swap
+        if (p != -1) {
+            for (int i = nums.length - 1; i > p; i--) {
+                if (nums[i] > nums[p]) {
+
+                    int temp = nums[p];
+                    nums[p] = nums[i];
+                    nums[i] = temp;
+
+                    break;
+                }
+            }
+        }
+
+        // Step 3: Reverse the elements after pivot
+        int start = p + 1;
+        int end = nums.length - 1;
+
+        while (start < end) {
+
+            int temp = nums[start];
+            nums[start] = nums[end];
+            nums[end] = temp;
+
+            start++;
+            end--;
+        }
+    }
+}
