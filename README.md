@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/Parththiv777/Training-placement-2/tree/master/0027-remove-element) |
 | [0202-happy-number](https://github.com/Parththiv777/Training-placement-2/tree/master/0202-happy-number) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Parththiv777/Training-placement-2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -32,4 +33,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Parththiv777/Training-placement-2/tree/master/0027-remove-element) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Parththiv777/Training-placement-2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+## Binary Search
+|  |
+| ------- |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Parththiv777/Training-placement-2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+## Sorting
+|  |
+| ------- |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Parththiv777/Training-placement-2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 <!---LeetCode Topics End-->
