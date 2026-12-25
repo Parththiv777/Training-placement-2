@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/Parththiv777/Training-placement-2/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Parththiv777/Training-placement-2/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Parththiv777/Training-placement-2/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2574-left-and-right-sum-differences](https://github.com/Parththiv777/Training-placement-2/tree/master/2574-left-and-right-sum-differences) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Parththiv777/Training-placement-2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Parththiv777/Training-placement-2/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Parththiv777/Training-placement-2/tree/master/3668-restore-finishing-order) |
@@ -67,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Parththiv777/Training-placement-2/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## Prefix Sum
+|  |
+| ------- |
+| [2574-left-and-right-sum-differences](https://github.com/Parththiv777/Training-placement-2/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
