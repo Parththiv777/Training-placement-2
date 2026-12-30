@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/Parththiv777/Training-placement-2/tree/master/0771-jewels-and-stones) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Parththiv777/Training-placement-2/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3668-restore-finishing-order](https://github.com/Parththiv777/Training-placement-2/tree/master/3668-restore-finishing-order) |
+| [3731-find-missing-elements](https://github.com/Parththiv777/Training-placement-2/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Parththiv777/Training-placement-2/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Math
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3467-transform-array-by-parity](https://github.com/Parththiv777/Training-placement-2/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Parththiv777/Training-placement-2/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Parththiv777/Training-placement-2/tree/master/3668-restore-finishing-order) |
+| [3731-find-missing-elements](https://github.com/Parththiv777/Training-placement-2/tree/master/3731-find-missing-elements) |
 | [3925-concatenate-array-with-reverse](https://github.com/Parththiv777/Training-placement-2/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
 |  |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Parththiv777/Training-placement-2/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Parththiv777/Training-placement-2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3467-transform-array-by-parity](https://github.com/Parththiv777/Training-placement-2/tree/master/3467-transform-array-by-parity) |
+| [3731-find-missing-elements](https://github.com/Parththiv777/Training-placement-2/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
 |  |
 | ------- |
