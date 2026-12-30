@@ -18,7 +18,8 @@ class Solution {
         }
        int ans[]=new int[arr.size()];
        for(int j:arr){
-         ans[index++]=j;
+         ans[index]=j;
+         index++;
        }
        return ans;
     }
