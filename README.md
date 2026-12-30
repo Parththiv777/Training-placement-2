@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Parththiv777/Training-placement-2/tree/master/0202-happy-number) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Parththiv777/Training-placement-2/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Parththiv777/Training-placement-2/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Two Pointers
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Parththiv777/Training-placement-2/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Parththiv777/Training-placement-2/tree/master/2574-left-and-right-sum-differences) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Parththiv777/Training-placement-2/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Parththiv777/Training-placement-2/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3467-transform-array-by-parity](https://github.com/Parththiv777/Training-placement-2/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Parththiv777/Training-placement-2/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Parththiv777/Training-placement-2/tree/master/3668-restore-finishing-order) |
